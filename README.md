@@ -25,6 +25,8 @@ EVENTORA is a mobile-based Smart Event Management Application developed using Re
 - Expo Location
 - Expo Image Picker
 - AsyncStorage
+- Firebase Authentication
+- Cloud Firestore
 
 ## 📱 Application Screens
 
@@ -64,6 +66,14 @@ npx expo start
 
 Scan the QR code using Expo Go to run the application on a compatible device.
 
+## 🌐 Expo Project
+
+View the project on Expo:
+
+[EVENTORA – SmartEventApp](https://expo.dev/accounts/varshini_varatharajan/projects/smarteventapp)
+
+**Expo Owner:** varshini_varatharajan
+
 ## 🎨 UI Theme
 
 - Charcoal
@@ -81,3 +91,13 @@ Project Repository: [SmartEventApp](https://github.com/varshini007-ops/SmartEven
 ---
 
 *EVENTORA – Discover Events. Connect. Experience.*
+
+## 📦 Releases
+
+[View Releases](https://github.com/varshini007-ops/SmartEventApp/releases)
+
+## 📊 Project Information
+
+- **Repository:** [SmartEventApp](https://github.com/varshini007-ops/SmartEventApp)
+- **Contributors:** 1
+- **Primary Language:** JavaScript

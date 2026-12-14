@@ -1,56 +1,83 @@
-# Welcome to your Expo app 👋
+# EVENTORA – Smart Event Management App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+EVENTORA is a mobile-based Smart Event Management Application developed using React Native and Expo. It helps users explore events, view event details, register for events, and manage their event activities in one place.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- **User Login & Registration** – Simple user entry screens.
+- **Event Dashboard** – Browse available events.
+- **Event Search & Categories** – Find events using search and category filters.
+- **Event Details** – View event date, location, and category.
+- **Event Registration** – Register for events and prevent duplicate registrations.
+- **Notifications** – Receive local event registration reminders.
+- **Location Access** – Get the user's current GPS location with permission.
+- **Profile Management** – View profile and select a profile photo using camera or gallery.
+- **Context API** – Share user and registration data across screens.
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Technologies Used
 
-2. Start the app
+- React Native
+- Expo
+- JavaScript
+- Expo Router
+- React Context API
+- Expo Notifications
+- Expo Location
+- Expo Image Picker
+- AsyncStorage
 
-   ```bash
-   npx expo start
-   ```
+## 📱 Application Screens
 
-In the output, you'll find options to open the app in a
+1. Welcome Screen
+2. Login Screen
+3. Registration Screen
+4. Home Dashboard
+5. Event Details
+6. Profile Screen
+7. Location Screen
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 🚀 Installation & Setup
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+Clone the repository:
 
 ```bash
-npm run reset-project
+git clone https://github.com/varshini007-ops/SmartEventApp.git
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Navigate to the project folder:
 
-### Other setup steps
+```bash
+cd SmartEventApp
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+Install dependencies:
 
-## Learn more
+```bash
+npm install
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Start the Expo development server:
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+```bash
+npx expo start
+```
 
-## Join the community
+Scan the QR code using Expo Go to run the application on a compatible device.
 
-Join our community of developers creating universal apps.
+## 🎨 UI Theme
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- Charcoal
+- Mustard Yellow
+- Ivory
+
+## 👩‍💻 Developer
+
+**Varshini Varatharajan**
+
+GitHub: [varshini007-ops](https://github.com/varshini007-ops)
+
+Project Repository: [SmartEventApp](https://github.com/varshini007-ops/SmartEventApp)
+
+---
+
+*EVENTORA – Discover Events. Connect. Experience.*
